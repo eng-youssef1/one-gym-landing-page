@@ -23,7 +23,7 @@ window.onscroll = () => {
 }
 
 const typed = new Typed('.multiplue-text', {
-    strings: ['Physical Fitness', 'Weight Gain','Strength Training','Fat Lose','Weight Liffting','Running'],
+    strings: ['Physical Fitness', 'Weight Gain','Strength Training','Fat Loss','Weight Lifting','Running'],
     typeSpeed: 50,
     backSpeed: 50,
     backDelay: 500,
